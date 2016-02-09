@@ -1,0 +1,96 @@
+=== Solicitando ayuda ===
+
+El programa de '''usuario''' (el que pide ayuda) envía inicialmente una petición (https/POST) a un script register.php en el servidor web.
+
+Incluirá está información:
+
+* local_ip: IP local
+* host: Nombre de la máquina
+* user: Usuario
+* system: Información del tipo de sistema linux que permita identificar la versión que usa 
+
+El servidor generará un ID único de sesión y lo devolverá como resultado de la petición http.
+
+La petición se archivará en el servidor web (agregando el ID, la IP externa y la fecha/hora), a la espera de atención por un técnico/voluntario experto.
+
+=== Atendiendo la petición ===
+
+Los técnicos o voluntarios expertos verán la lista de peticiones pendientes y podrán seleccionar una con un simple click.
+
+{| cellpadding="5" cellspacing="0"
+! style="background-color:#003366; color:white;" | Fecha/Hora
+! style="background-color:#003366; color:white;" | Usuario
+! style="background-color:#003366; color:white;" | Sistema
+! style="background-color:#003366; color:white;" | Tipo
+! style="background-color:#003366; color:white;" | IP (interna - externa)
+|- 
+| style="border:1px solid black;" | 15/Jul/2009 10:30
+| style="border:1px solid black;" | alfem
+| style="border:1px solid black;" | guadaportatil
+| style="border:1px solid black;" | guadalinex v6
+| style="border:1px solid black;" | 10.9.9.22 - 88.23.123.85
+|- 
+| style="border:1px solid black;" | 17/Ago/2009 12:41
+| style="border:1px solid black;" | donovan 
+| style="border:1px solid black;" | nemesis 
+| style="border:1px solid black;" | ubuntu 9.04
+| style="border:1px solid black;" | 192.168.1.10 - 91.32.4.29
+|}
+
+Al optar por una de ellas se iniciará la sesión de soporte técnico, creando un directorio en el servidor web donde guardar los datos (comandos, logs, chat...).
+
+=== La Asistencia ===
+
+El '''experto''' enviará un comando o una macro al servidor web y esperará respuesta. En un directorio identificado por el código de sesión guardará un fichero ''command'' con uno de estos formatos:
+
+ 0000:RUN: ''comando a ejecutar por el usuario''
+
+Para que el programa de '''usuario''' ejecute un comando. ''0000'' será un contador autoincrementado por el servidor. ''RUN'' es un palabra clave y a continuación sigue la línea de comando.
+
+ 0001:MACRO: screenshot
+
+Para capturar la pantalla del '''usuario'''. Donde ''0001'' sería el mismo contador autoincrementado. ''MACRO'' es una palabra clave y ''screenshot'' el nombre de la macro a ejecutar. En un futuro se podrán implementar otras.
+
+El programa de '''usuario''' recogerá este fichero ''command'' mediante https y ejecutará el comando o macro. En ese momento será borrado del servidor y agregado a ''command.log''
+
+La salida del comando será enviada de nuevo al servidor web donde se creará un fichero ''output.0000'' en el directorio de sesión. El contador ''count'' será incrementado para el siguiente comando.
+
+=== Charlando con el usuario ===
+
+El '''experto''' o el '''usuario''' podrán también intercambiar mensajes aclaratorios o dudas. 
+
+Al escribir una línea, el '''experto''' creará o agregará la línea al fichero ''chat-e'' del servidor, que será recuperado y mostrado al '''usuario'''. En el momento en que este fichero es leido por el '''usuario''', será vaciado del servidor y agregado al histórico de chat ''chat.log''
+
+El '''usuario''' igualmente creará el fichero ''chat-u'' que será recuperado por el '''experto''', vaciado y agregado a ''chat.log''.
+
+=== Estructura de directorios en el servidor ===
+
+ ./unamano
+  |
+  |_index.php (lista de peticiones de ayuda)
+  |_register.php (registra una nueva petición)
+  |_chat.php (maneja el trafico de líneas de chat entre experto y usuario y viceversa)
+  |_command.php (maneja el trafico de comandos entre experto y usuario)
+  |
+  |_sesions
+    |
+    |_01231313131312
+    | |_count
+    | |_command
+    | |_output.0001
+    | |_output.0002
+    | |_output.0003
+    | |_chat1
+    | |_chat2
+    | |_chat.log
+    |
+    |_02947927498273
+      |_count
+      |_command
+      |_output.0001
+      |_output.0002
+      |_chat1
+      |_chat.log
+
+
+<references />
