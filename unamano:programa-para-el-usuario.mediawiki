@@ -13,19 +13,19 @@ El programa en el cliente es una interfaz limpia donde podrá observar como el e
 
 Cuando el usuario ejecuta el programa Unamano, lo primero que se encontrará será la siguiente ventana.
 
-[[Imagen:client.png|px||]]
+[[https://github.com/alfem/unamano/raw/master/images/Client.png]]
 
 Como se puede observar es una ventana bastante simple y con lo que es relativamente importante, pedir ayuda. Mediante el botón pedir ayuda, el programa se pondrá en contacto con el [[unamano:servidor web | servidor web]] a través de la librería [[unamano:webecho | webecho]], de forma que en el [[unamano:servidor web | servidor web]] quede latente ésta petición por parte del usuario.
 
 También se dispone de una lista desplegable donde podrá seleccionar los distintos centros de soporte que tengas configurado en tu aplicación, puede acceder a la configuración y añadir nuevos centros, además de más opciones, mediante la pestaña Opciones &rarr; Configuración
 
-[[Imagen:configuration.png|px||]]
+[[https://github.com/alfem/unamano/raw/master/images/Configuration.png]]
 
 === Pantalla de chat ===
 
 En esta parte del programa, el usuario podrá chatear con el experto mientras se ejecutan comandos en su máquina simultáneamente.
 
-[[Imagen:chat.png|px||]]
+[[https://github.com/alfem/unamano/raw/master/images/Chat.png]]
 
 Esta ventana de la aplicación se compone de dos grandes partes, por un lado tenemos el chat, donde el usuario podrá interactuar mediante mensajes de texto con el experto. Este chat usa también la librería [[unamano:webecho | webecho]] con lo que el mensaje puede tardar un poco en llegar a la otra parte.
 La otra gran parte de la ventana es el registro o log, en éste se puede observar que es lo que está haciendo en cada momento el experto y la propia aplicación, éste registro lo puede definir el usuario de forma que sea más completo o menos dependiendo de las opciones marcadas en los casilleros inferiores. Cada opción tiene una funcionalidad concreta:
