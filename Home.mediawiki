@@ -19,26 +19,25 @@ Tienes un familiar que vive lejos, y te ha llamado cien veces para que le arregl
 UNAMANO es un programa de control remoto que funciona usando un servidor web como pared de frontón:
 
 === 1 - El usuario pide ayuda, pulsando un botón en UNAMANO (un programa instalado en su ordenador)  ===
-[[Imagen:unamano-1.gif|400px||]]
+[[https://github.com/alfem/unamano/raw/master/images/Unamano-1.gif|400px||]]
 
 === 2 - El técnico o voluntario ve la petición de socorro en una página web y se decide a ayudar ===
-[[Imagen:unamano-2.gif|400px||]]
-
+[[https://github.com/alfem/unamano/raw/master/images/Unamano-2.gif|400px||]]
 
 === 3 - El usuario le da permiso para manipular su sistema ===
-[[Imagen:unamano-3.gif|400px||]]
+[[https://github.com/alfem/unamano/raw/master/images/Unamano-3.gif|400px||]]
 
 === 4 - El técnico deja un comando en el servidor web para que UNAMANO lo ejecute en el ordenador del usuario ===
-[[Imagen:unamano-4.gif|400px||]]
+[[https://github.com/alfem/unamano/raw/master/images/Unamano-4.gif|400px||]]
 
 === 5 - UNAMANO descarga el comando, y lo ejecuta ===
-[[Imagen:unamano-5.gif|400px||]]
+[[https://github.com/alfem/unamano/raw/master/images/Unamano-5.gif|400px||]]
 
 === 6 - UNAMANO envía el resultado del comando al servidor web ===
-[[Imagen:unamano-6.gif|400px||]]
+[[https://github.com/alfem/unamano/raw/master/images/Unamano-6.gif|400px||]]
 
 === 7 - El técnico ve la salida del comando y descubre lo que falla ===
-[[Imagen:unamano-7.gif|400px||]]
+[[https://github.com/alfem/unamano/raw/master/images/Unamano-7.gif|400px||]]
 
 = ¿Qué ventajas tiene UNAMANO sobre VNC, NX...?  =
 
