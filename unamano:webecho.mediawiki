@@ -1,0 +1,57 @@
+= WebEcho =
+
+Para aislar la comunicación de cliente y servidor, vamos a desarrollar una librería en Python que permita el mantenimiento de sesiones, así como el envío de textos y binarios entre las partes implicadas, usando siempre un servidor web externo. A este sistema lo llamamos '''WebEcho'''.
+
+Esta es la documentación de las clases:
+
+=== Clase Connection: ===
+
+====  Métodos: ====
+* connection,errcode,errtext = connection.open(server, version, user, rol, msg, refresh, timeout)
+** Valores de retorno:
+*** objeto connection 
+*** código de error ("ok","link","server")
+*** descripción del error
+* connection_dict=connection.list(rol,status)
+* session,errcode,errtext = connection.link(connection)
+* session,errcode,errtext = connection.wait()
+* connection.close()
+
+==== Atributos: ====
+* connection.refresh
+* connection.timeout
+* connection.user
+* connection.rol
+* connection.lastupdate
+
+=== Clase Sessión: ===
+
+====  Métodos: ====
+* session.close()
+* errcode=session.send(text)
+* errcode=session.sendfile(path)
+* dic,errcode=session.receive()
+
+==== Atributos: ====
+* session.refresh
+* session.timeout
+* session.status
+* sessión.user
+* session.lastupdate
+
+=== Clase User: ===
+
+====  Métodos: ====
+* user=user.new(name, avatar, attributes_dict)
+
+==== Atributos ====
+* user.name
+* user.avatar
+* user.attributes_dict
+
+=== Tecnologías para la implementación ===
+* BOSH [http://xmpp.org/extensions/xep-0206.html Especificacion BOSH]
+* Diesel[http://dieselweb.org/lib/  web]
+* Twisted [http://twistedmatrix.com web][http://twistedmatrix.com/projects/core/documentation/howto/index.html doc]
+* Tornado web [http://www.tornadoweb.org/ web]
+<references />
