@@ -1,0 +1,58 @@
+= ¿Necesitas ayuda con el ordenador? Pide UNAMANO! =
+[[Imagen:unamano-screenshot.png|left|]]El correo ha dejado de funcionar, quieres ampliar el disco, o hacer una copia de seguridad, pero te parece arriesgado y te gustaría contar con alguien experimentado que te ayude. Arrancas UNAMANO, pulsas un botón, y alguien de confianza se hace cargo de tu ordenador y soluciona tu problema. 
+
+Si quieres, puedes revisar cada comando antes de ejecutarlo y así de paso aprendes a hacerlo tú sólo la próxima vez.
+<br/>
+<br/>
+<br/>
+<br/>
+
+= ¿Sabes mucho de informática? Echa UNAMANO! =
+
+Tienes un familiar que vive lejos, y te ha llamado cien veces para que le arregles el ordenador. Tú tienes un firewall, él tiene un firewall, y no hay manera de explicarle cómo abrir un puerto para usar VNC u otro programa de control remoto. UNAMANO no necesita tocar redes ni firewalls. Si tu ordenador y el de tu familiar pueden navegar por la web, entonces UNAMANO funcionará.
+
+
+= ¿Qué es UNAMANO? =
+
+UNAMANO es un programa de control remoto que funciona usando un servidor web como pared de frontón:
+
+=== 1 - El usuario pide ayuda, pulsando un botón en UNAMANO (un programa instalado en su ordenador)  ===
+[[Imagen:unamano-1.gif|400px||]]
+
+=== 2 - El técnico o voluntario ve la petición de socorro en una página web y se decide a ayudar ===
+[[Imagen:unamano-2.gif|400px||]]
+
+
+=== 3 - El usuario le da permiso para manipular su sistema ===
+[[Imagen:unamano-3.gif|400px||]]
+
+=== 4 - El técnico deja un comando en el servidor web para que UNAMANO lo ejecute en el ordenador del usuario ===
+[[Imagen:unamano-4.gif|400px||]]
+
+=== 5 - UNAMANO descarga el comando, y lo ejecuta ===
+[[Imagen:unamano-5.gif|400px||]]
+
+=== 6 - UNAMANO envía el resultado del comando al servidor web ===
+[[Imagen:unamano-6.gif|400px||]]
+
+=== 7 - El técnico ve la salida del comando y descubre lo que falla ===
+[[Imagen:unamano-7.gif|400px||]]
+
+= ¿Qué ventajas tiene UNAMANO sobre VNC, NX...?  =
+
+La mayoría de programas de control remoto necesitan una conexión directa entre el ordenador que pide ayuda y el del técnico. A menudo uno de los dos, o ambos, están detrás de un firewall o proxy que impide estas conexiones. Sortear estas medidas de protección excede la capacidad de la mayoría de usuarios. 
+
+UNAMANO sólo necesita que ambos ordenadores puedan navegar por Internet (http). 
+
+Por contra, UNAMANO es un sistema para control remoto basado en comandos del sistema. No pretende manejar el ratón o el cursor a distancia ni ver las ventanas del usuario en vivo y en directo.
+
+
+= Componentes =
+
+* Protocolo de comunicación asíncrona [[unamano:webecho | WebEcho]]
+* [[unamano:programa para el usuario | Programa para el usuario]]
+* En el [[unamano:servidor web | servidor web]]
+* [[unamano:programa para el tecnico | Programa para el técnico]]
+
+<references />
+
