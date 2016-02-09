@@ -1,5 +1,7 @@
 = ¿Necesitas ayuda con el ordenador? Pide UNAMANO! =
-[[Imagen:unamano-screenshot.png|left|]]El correo ha dejado de funcionar, quieres ampliar el disco, o hacer una copia de seguridad, pero te parece arriesgado y te gustaría contar con alguien experimentado que te ayude. Arrancas UNAMANO, pulsas un botón, y alguien de confianza se hace cargo de tu ordenador y soluciona tu problema. 
+[[https://github.com/alfem/unamano/raw/master/images/Unamano-screenshot.png|left|]]
+
+El correo ha dejado de funcionar, quieres ampliar el disco, o hacer una copia de seguridad, pero te parece arriesgado y te gustaría contar con alguien experimentado que te ayude. Arrancas UNAMANO, pulsas un botón, y alguien de confianza se hace cargo de tu ordenador y soluciona tu problema. 
 
 Si quieres, puedes revisar cada comando antes de ejecutarlo y así de paso aprendes a hacerlo tú sólo la próxima vez.
 <br/>
